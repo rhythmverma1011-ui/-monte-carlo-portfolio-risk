@@ -1,0 +1,8 @@
+# Runtime dependencies for the web app (Streamlit Community Cloud installs these).
+streamlit==1.40.1
+plotly==7.1.0
+yfinance==1.2.0
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+multitasking<0.0.12; python_version < "3.9"

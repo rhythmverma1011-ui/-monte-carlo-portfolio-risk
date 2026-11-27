@@ -1,0 +1,96 @@
+{
+  "summaries": {
+    "normal": {
+      "mean_pnl": 2685.074526044881,
+      "std_pnl": 28577.422880306432,
+      "prob_loss": 0.46885,
+      "median_max_drawdown": 0.022270852780661855,
+      "VaR_95": 43081.65549046778,
+      "ES_95": 54588.32474230808,
+      "VaR_99": 61849.21317240728,
+      "ES_99": 70974.07646665045
+    },
+    "student_t": {
+      "mean_pnl": 2801.725714365658,
+      "std_pnl": 29070.958300007664,
+      "prob_loss": 0.46685,
+      "median_max_drawdown": 0.018308808790064544,
+      "VaR_95": 41126.53074129876,
+      "ES_95": 56542.22116370094,
+      "VaR_99": 63463.90615872647,
+      "ES_99": 83292.28669181372
+    },
+    "bootstrap": {
+      "mean_pnl": 3155.6106616459347,
+      "std_pnl": 28450.615856282493,
+      "prob_loss": 0.45885,
+      "median_max_drawdown": 0.017605875421711825,
+      "VaR_95": 41698.26497320372,
+      "ES_95": 58733.35083371371,
+      "VaR_99": 70236.53436429513,
+      "ES_99": 83978.90092573114
+    }
+  },
+  "backtest": {
+    "normal": {
+      "observations": 2019,
+      "exceptions": 32,
+      "expected_exceptions": 20.19000000000002,
+      "exception_rate": 0.0158494304110946,
+      "kupiec_LR": 5.92501951791769,
+      "kupiec_p": 0.014927372964840036,
+      "christoffersen_LR": 0.38726030195414296,
+      "christoffersen_p": 0.5337430302133821,
+      "cond_coverage_LR": 6.312279819871833,
+      "cond_coverage_p": 0.042589824747242266,
+      "exceptions_last_250": 1,
+      "basel_zone": "green"
+    },
+    "student_t": {
+      "observations": 2019,
+      "exceptions": 25,
+      "expected_exceptions": 20.19000000000002,
+      "exception_rate": 0.012382367508667657,
+      "kupiec_LR": 1.0760038602138593,
+      "kupiec_p": 0.2995932428818916,
+      "christoffersen_LR": 0.6272116323196997,
+      "christoffersen_p": 0.4283799538934311,
+      "cond_coverage_LR": 1.703215492533559,
+      "cond_coverage_p": 0.4267283092929274,
+      "exceptions_last_250": 1,
+      "basel_zone": "green"
+    },
+    "bootstrap": {
+      "observations": 2019,
+      "exceptions": 24,
+      "expected_exceptions": 20.19000000000002,
+      "exception_rate": 0.01188707280832095,
+      "kupiec_LR": 0.6848540949785615,
+      "kupiec_p": 0.40792022850662235,
+      "christoffersen_LR": 0.5777471495734972,
+      "christoffersen_p": 0.44719672365325147,
+      "cond_coverage_LR": 1.2626012445520587,
+      "cond_coverage_p": 0.5318995505222628,
+      "exceptions_last_250": 1,
+      "basel_zone": "green"
+    }
+  },
+  "stress": {
+    "Base": {
+      "VaR": 61849.21317240728,
+      "ES": 70974.07646665045
+    },
+    "Vol x2": {
+      "VaR": 119288.5401849874,
+      "ES": 135569.29541344143
+    },
+    "Correlation spike (>=0.8)": {
+      "VaR": 70230.34637457032,
+      "ES": 80849.07820666599
+    },
+    "Crisis (vol x2.5 + corr spike + drift -40%/yr)": {
+      "VaR": 175432.45978163916,
+      "ES": 197843.2240294078
+    }
+  }
+}

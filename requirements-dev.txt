@@ -1,0 +1,5 @@
+# Local development: tests, the command-line report (matplotlib), browser screenshots.
+-r requirements.txt
+matplotlib>=3.7
+pytest>=7
+playwright>=1.48
