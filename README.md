@@ -4,7 +4,7 @@ An interactive web app: pick stocks, decide how much to put in each, and see **2
 versions of the next 12 months**, built from 10 years of real market data, with risk explained in
 plain English.
 
-**Live app:** _add your Streamlit link here after deploying_
+**Live app:** <https://rhythm-portfolio-risk.streamlit.app/>
 
 ## What it does
 
@@ -41,7 +41,7 @@ python -m pytest -q               # 22 tests (some need internet for Yahoo Finan
 
 1. Push this folder to a GitHub repository.
 2. Go to <https://share.streamlit.io>, sign in with GitHub, click **Create app**.
-3. Pick the repo, branch `main`, main file `app.py`. Under **Advanced settings** choose Python 3.11 or 3.12.
+3. Pick the repo, branch `main`, main file `app.py`. Under **Advanced settings** choose **Python 3.12** (Streamlit 1.40 does not run on 3.14, the current default).
 4. Click **Deploy**. Every `git push` to `main` redeploys automatically.
 
 ## Project layout
